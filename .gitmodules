@@ -1,0 +1,6 @@
+[submodule "third_party/FreeRTOS-Kernel"]
+	path = third_party/FreeRTOS-Kernel
+	url = https://github.com/raspberrypi/FreeRTOS-Kernel.git
+[submodule "third_party/pico-tflmicro"]
+	path = third_party/pico-tflmicro
+	url = https://github.com/raspberrypi/pico-tflmicro.git
